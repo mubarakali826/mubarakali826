@@ -40,7 +40,6 @@ const MubarakAli = {
     role: "Full Stack Developer",
     company: "Microcerts",
     location: "Pakistan",
-    Founder: "https://brightgist.com"
 
     frontend: [
         "React",
@@ -81,6 +80,7 @@ const MubarakAli = {
     experience: "1.5+ Years",
 };
 ```
+<h1 href="https://brightgist.com"> Founder At BrightGist <a href="https://brightgist.com">Visit</a> </h1>
 💻 Tech Stack
 <div align="center">
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,express,ts,js,mongodb,postgres,mysql,firebase,docker,git,github,tailwind,redux,figma,php,django,reactivex&perline=10" />
