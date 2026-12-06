@@ -40,6 +40,7 @@ const MubarakAli = {
     role: "Full Stack Developer",
     company: "Microcerts",
     location: "Pakistan",
+    Founder: "https://brightgist.com"
 
     frontend: [
         "React",
