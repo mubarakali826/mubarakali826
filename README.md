@@ -38,7 +38,7 @@
 ```javascript
 const MubarakAli = {
     role: "Full Stack Developer",
-    company: "Mediatiz Foundation",
+    company: "Microcerts",
     location: "Pakistan",
 
     frontend: [
